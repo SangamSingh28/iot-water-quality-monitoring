@@ -1,33 +1,41 @@
 # IoT-Based Water Quality Monitoring System
 
 ## Project Overview
-An IoT-based water quality monitoring system implemented using an ESP32 and multiple sensors to monitor water-quality parameters.
+A prototype water-quality monitoring system implemented with an ESP32 and connected sensors. It displays sensor readings on a web dashboard that can be opened from a smartphone browser over the ESP32's Wi-Fi connection.
 
-The ESP32 uses Wi-Fi connectivity to provide a web-based dashboard that can be accessed through a smartphone browser, allowing users to view the sensor readings wirelessly.
-
-## Components Used
+## Hardware Components
 - ESP32 development board
-- pH sensor
+- pH sensing module
 - TDS sensor
-- Temperature sensor
+- Waterproof metal-probe temperature sensor
 - Buzzer
-- Breadboard and connecting wires
+- Breadboard and jumper wires
 
-## Key Features
-- Monitoring of pH, TDS and temperature
-- Wi-Fi-based communication using ESP32
-- Smartphone access through a web browser
-- Web-based display of sensor readings
-- Practical testing at different locations across the college campus
+## Features
+- Monitors pH-related, TDS and temperature readings
+- Uses the ESP32's built-in Wi-Fi capability
+- Provides a browser-based dashboard for smartphone access
+- Was tested at different locations around the college campus
 
-## Working Principle
-The connected sensors collect water-quality readings, which are processed by the ESP32. The ESP32 provides a Wi-Fi connection and a web interface. By connecting a smartphone to the ESP32's Wi-Fi network and opening the provided web address in a browser, users can view the measured parameters.
+## How It Was Used
+1. Power the ESP32 and sensor setup.
+2. Connect a smartphone to the Wi-Fi network provided by the ESP32.
+3. Open the local web address in the phone's browser.
+4. View the readings shown on the dashboard.
 
-## Implementation
-The project involved hardware assembly, sensor interfacing, ESP32 configuration and practical testing. The software implementation was carried out with reference to existing code.
-##Project Status
-Project Status
-Hardware implementation and practical testing completed.
-Hardware implementation and practical testing completed.
+## Implementation Notes
+The hardware was assembled and tested as a working prototype. The software was implemented with the help of reference code and adapted for the project. The source code is not currently included in this repository.
+
+## Hardware Demonstration
+![Water quality monitoring hardware setup](images/water-quality-monitoring-setup.webp)
+
+## Example Dashboard Snapshot
+The shared demonstration photograph shows one reading snapshot:
+- TDS: 164 ppm
+- Estimated pH: 7.37
+- Temperature: 28.4 °C
+
+These are example displayed readings from the photographed test, not certified water-quality results. Sensor calibration and testing against reference instruments are required before drawing conclusions about water safety.
+
 ## Project Status
-Hardware implementation and practical testing completed.
+Hardware implementation and practical campus testing completed. Source-code reconstruction and verification are pending.
